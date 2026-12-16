@@ -175,3 +175,6 @@ function refusalReport(dir: string, root: 'game' | 'app', caps: DossierCaps, err
     `(buildDossier stopped at the first it met: ${err.message})`,
   ].join('\n');
 }
+
+// Entry Karang Biru: game cari perbedaan bertema terumbu karang, 3 level dengan total 24 beda.
+export const ENTRY_TITLE = "Karang Biru — Spot the Difference";
